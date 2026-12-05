@@ -1,0 +1,218 @@
+{
+  "(no extension)": {
+    "count": 7,
+    "bytes": 29180314
+  },
+  ".ani": {
+    "count": 36,
+    "bytes": 810760
+  },
+  ".asi": {
+    "count": 6,
+    "bytes": 937472
+  },
+  ".bik": {
+    "count": 12,
+    "bytes": 50990224
+  },
+  ".bmp": {
+    "count": 5,
+    "bytes": 2803316
+  },
+  ".bz2": {
+    "count": 2,
+    "bytes": 1580755
+  },
+  ".chi": {
+    "count": 2,
+    "bytes": 144404
+  },
+  ".config": {
+    "count": 1,
+    "bytes": 1087
+  },
+  ".configщщщщ": {
+    "count": 1,
+    "bytes": 1087
+  },
+  ".dat": {
+    "count": 1,
+    "bytes": 30221
+  },
+  ".des": {
+    "count": 28,
+    "bytes": 102402484
+  },
+  ".dll": {
+    "count": 146,
+    "bytes": 263493597
+  },
+  ".dllщщщщ": {
+    "count": 1,
+    "bytes": 27728
+  },
+  ".erl": {
+    "count": 28,
+    "bytes": 3143144
+  },
+  ".erv": {
+    "count": 2,
+    "bytes": 139264
+  },
+  ".exe": {
+    "count": 5,
+    "bytes": 131546735
+  },
+  ".exeщщщ": {
+    "count": 1,
+    "bytes": 290816
+  },
+  ".flt": {
+    "count": 6,
+    "bytes": 299008
+  },
+  ".gz": {
+    "count": 12,
+    "bytes": 15949387
+  },
+  ".ico": {
+    "count": 2,
+    "bytes": 53164
+  },
+  ".ini": {
+    "count": 26,
+    "bytes": 205816
+  },
+  ".int": {
+    "count": 50,
+    "bytes": 73858891
+  },
+  ".jpg": {
+    "count": 2,
+    "bytes": 54656
+  },
+  ".jpn": {
+    "count": 50,
+    "bytes": 73848500
+  },
+  ".kor": {
+    "count": 1,
+    "bytes": 64896
+  },
+  ".lib": {
+    "count": 1,
+    "bytes": 26530
+  },
+  ".log": {
+    "count": 1,
+    "bytes": 45056
+  },
+  ".manifest": {
+    "count": 2,
+    "bytes": 922
+  },
+  ".mcp": {
+    "count": 78,
+    "bytes": 2456279
+  },
+  ".md": {
+    "count": 1,
+    "bytes": 5953
+  },
+  ".mpp": {
+    "count": 36,
+    "bytes": 1384503
+  },
+  ".new": {
+    "count": 1,
+    "bytes": 1190272
+  },
+  ".now": {
+    "count": 2,
+    "bytes": 2380544
+  },
+  ".pp": {
+    "count": 1,
+    "bytes": 13
+  },
+  ".properties": {
+    "count": 2,
+    "bytes": 124
+  },
+  ".ps1": {
+    "count": 2,
+    "bytes": 13527
+  },
+  ".rob": {
+    "count": 1,
+    "bytes": 3272686
+  },
+  ".rus": {
+    "count": 50,
+    "bytes": 73905271
+  },
+  ".sh": {
+    "count": 1,
+    "bytes": 9722
+  },
+  ".sha": {
+    "count": 1,
+    "bytes": 4042838
+  },
+  ".sha256": {
+    "count": 1,
+    "bytes": 12713
+  },
+  ".tbl": {
+    "count": 347,
+    "bytes": 1627630883
+  },
+  ".tha": {
+    "count": 50,
+    "bytes": 6020837
+  },
+  ".tmp": {
+    "count": 3,
+    "bytes": 319725568
+  },
+  ".trk": {
+    "count": 50,
+    "bytes": 73908003
+  },
+  ".twn": {
+    "count": 50,
+    "bytes": 73803009
+  },
+  ".txt": {
+    "count": 20,
+    "bytes": 89510
+  },
+  ".u": {
+    "count": 15,
+    "bytes": 24949728
+  },
+  ".umap": {
+    "count": 431,
+    "bytes": 794782242
+  },
+  ".upk": {
+    "count": 86451,
+    "bytes": 57729730131
+  },
+  ".usf": {
+    "count": 1,
+    "bytes": 12830
+  },
+  ".ver": {
+    "count": 2,
+    "bytes": 50
+  },
+  ".xz": {
+    "count": 9,
+    "bytes": 41188064
+  },
+  ".zip": {
+    "count": 1,
+    "bytes": 24169
+  }
+}

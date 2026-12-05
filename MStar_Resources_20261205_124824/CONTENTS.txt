@@ -1,0 +1,58 @@
+Mode: ALL FILES - may include private data
+Files by extension:
+(no extension): 7
+.ani: 36
+.asi: 6
+.bik: 12
+.bmp: 5
+.bz2: 2
+.chi: 2
+.config: 1
+.configщщщщ: 1
+.dat: 1
+.des: 28
+.dll: 146
+.dllщщщщ: 1
+.erl: 28
+.erv: 2
+.exe: 5
+.exeщщщ: 1
+.flt: 6
+.gz: 12
+.ico: 2
+.ini: 26
+.int: 50
+.jpg: 2
+.jpn: 50
+.kor: 1
+.lib: 1
+.log: 1
+.manifest: 2
+.mcp: 78
+.md: 1
+.mpp: 36
+.new: 1
+.now: 2
+.pp: 1
+.properties: 2
+.ps1: 2
+.rob: 1
+.rus: 50
+.sh: 1
+.sha: 1
+.sha256: 1
+.tbl: 347
+.tha: 50
+.tmp: 3
+.trk: 50
+.twn: 50
+.txt: 20
+.u: 15
+.umap: 431
+.upk: 86451
+.usf: 1
+.ver: 2
+.xz: 9
+.zip: 1
+
+Send all S*.zip and RESTORE_SAMPLES.json together. Review all files for private data before sharing.
